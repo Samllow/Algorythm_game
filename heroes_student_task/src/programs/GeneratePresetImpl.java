@@ -42,7 +42,7 @@ public class GeneratePresetImpl implements GeneratePreset {
 
             // до 11 юнитов этого типа, пока хватает очков
             while (already < MAX_PER_TYPE && template.getCost() <= remaining) {
-                armyUnits.add(template);          // без копирования и без координат
+                armyUnits.add(template);
                 remaining -= template.getCost();
                 already++;
             }
